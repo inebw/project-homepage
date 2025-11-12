@@ -1,3 +1,320 @@
+* {
+  padding: 0;
+  margin: 0;
+  line-height: 1.5;
+  letter-spacing: 0.1rem;
+  background: none;
+  border: none;
+}
+
+body img,
+body div {
+  border-radius: 8px;
+}
+
 body {
-  background-color: violet;
+  font-family:
+    system-ui,
+    -apple-system,
+    BlinkMacSystemFont,
+    "Segoe UI",
+    Roboto,
+    Oxygen,
+    Ubuntu,
+    Cantarell,
+    "Open Sans",
+    "Helvetica Neue",
+    sans-serif;
+  display: flex;
+  flex-direction: column;
+  gap: 120px;
+}
+
+.contact-me-title,
+.my-work,
+.about-me,
+.photo-sec > *,
+.photo-sec {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+header {
+  border-radius: 0px;
+  position: relative;
+  background: #2a7b9b;
+  background: linear-gradient(
+    160deg,
+    rgba(42, 123, 155, 1) 34%,
+    rgba(255, 255, 255, 1) 0%
+  );
+}
+
+picture > img {
+  width: 80%;
+  margin: 24px;
+}
+
+.project,
+picture > img {
+  box-shadow: 0px 0px 8px #00000090;
+}
+
+h1.name {
+  text-align: center;
+  line-height: 0.8;
+  position: absolute;
+  top: 4%;
+  font-size: 3.5rem;
+  color: #292929;
+  text-shadow: 0px 0px 4px white;
+}
+
+h2 {
+  font-size: 2.3rem;
+}
+
+p.about-me-description {
+  margin: 10px 24px 10px 24px;
+  font-size: 1.2rem;
+}
+
+.contact-me-contact,
+.about-me-contact {
+  display: flex;
+  gap: 10px;
+}
+
+a {
+  width: 35px;
+  height: 32px;
+  display: block;
+  text-indent: -9999px;
+  overflow: hidden;
+}
+
+.github {
+  background: no-repeat url("icons/github-original.svg");
+}
+
+.twitter {
+  height: 28px;
+  background: no-repeat url("icons/twitter-original.svg");
+}
+
+.linkedin {
+  background: no-repeat url("icons/linkedin-plain.svg");
+}
+
+.live-demo {
+  background: no-repeat url("icons/new-tab.svg");
+}
+
+.projects {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(400px, 1fr));
+}
+
+.project {
+  margin: 24px;
+}
+
+.proj {
+  box-sizing: border-box;
+  max-width: 100%;
+  height: 350px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  color: beige;
+}
+
+.proj-footer {
+  padding: 12px;
+}
+
+.proj-footer-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.proj-footer-header > a {
+  width: 22px;
+}
+
+.proj-footer-header > .github {
+  margin: 0px 10px 0px auto;
+}
+
+.proj-name {
+  font-size: 1.6rem;
+}
+
+.image-6 {
+  background-color: #81b29a;
+}
+
+.image-5 {
+  background-color: #fcbf49;
+}
+
+.image-4 {
+  background-color: #f77f00;
+}
+
+.image-3 {
+  background-color: #d62828;
+}
+
+.image-2 {
+  background-color: #457b9d;
+}
+
+.image-1 {
+  background-color: #e07a5f;
+}
+
+footer {
+  background-color: #2a7b9b;
+  color: #fff2f2;
+}
+
+.contact-me-sec {
+  margin: 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+}
+
+p.contact-me-description {
+  font-size: 1.2rem;
+}
+
+.contact-info > p {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.contact-info > p::before {
+  height: 1rem;
+  width: 1rem;
+}
+
+.phone::before {
+  display: flex;
+  content: "";
+  display: inline-block;
+  background: no-repeat url("icons/phone.svg");
+}
+
+.mail::before {
+  content: "";
+  display: inline-block;
+  background: no-repeat url("icons/mail.svg");
+}
+
+.contact-me-contact {
+  align-self: center;
+}
+
+footer > picture > img {
+  margin: 0px;
+  width: 100%;
+}
+
+@media (min-width: 800px) {
+  header {
+    border-radius: 0px;
+    background: #2a7b9b;
+    background: linear-gradient(
+      160deg,
+      rgba(42, 123, 155, 1) 54%,
+      rgba(255, 255, 255, 1) 0%
+    );
+    padding: 48px;
+  }
+
+  h1.name {
+    font-size: 400%;
+    top: 0%;
+    left: 110%
+  }
+
+  .photo-sec {
+    position: relative;
+    display: block;
+    float: left;
+    width: 60%;
+    margin: 0px 1.5rem 0px 0px;
+  }
+
+  picture > img {
+    width: 100%;
+    height: 100%;
+    margin: 0;
+  }
+
+  .about-me {
+    padding: 10px 30px 30px 30px;
+    margin: 15% 24px 0px 15%;
+    display: block;
+    background-color: #ffffff;
+    box-shadow: 0px 0px 4px gray;
+  }
+
+  .about-me-contact {
+    display: none;
+  }
+
+  main,
+  footer {
+    padding: 24px 48px 24px 48px;
+  }
+
+  footer {
+    display: flex;
+    gap: 20px;
+    align-items: center;
+  }
+
+  .contact-me-title,
+  .contact-me-contact {
+    align-self: flex-start;
+    justify-self: flex-start;
+  }
+
+  footer > picture > img {
+    float: right;
+    width: 80%;
+  }
+}
+
+@media (min-width: 1200px) {
+  .photo-sec {
+    width: 60%;
+  }
+  h1.name {
+    font-size: 500%;
+    top: 85%;
+    left: 30%;
+  }
+
+  .about-me {
+    margin: 5% 48px 0px 15%;
+  }
+
+  .about-me-contact {
+    display: flex;
+    justify-self: flex-end;
+  }
+
+  header,
+  main,
+  footer {
+    padding: 120px;
+  }
 }
